@@ -76,3 +76,8 @@ uv run python -m career_pipeline jp fx    # 一部だけ（fx, prices, tax, jp, 
 - Ministry of Manpower Singapore, Occupational Wages 2025 / Labour Force in Singapore 2025
 - 통계청 KOSIS 고용형태별근로실태조사・사업체노동력조사（韓国）
 - 家賃: 総務省「住宅・土地統計調査」2023、ACS 2024 B25031、ONS Price Index of Private Rents、Statistics Canada 46-10-0092、Destatis Mikrozensus 2022、Carte des loyers 2025（ANIL/DHUP）
+
+## 作者
+
+イワン・ドルゴフ — 東京在住のテックリード／フルスタックエンジニアです。
+ケーススタディと技術メモ: <https://aligator527.github.io/ja/>
